@@ -1,0 +1,33 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>rdjpower's websitorium</title>
+    <link rel="stylesheet" href="default.css">
+    <link rel="icon" type="image/png" href="favicon.ico">
+    <script src="menu.js" defer></script>
+</head>
+
+<body>
+    <div class="mid">
+        <p id="lol" style="font-size: 2.5vmin;" class="text">
+            I have free commissions on Discord if you like my art!!! (no nsfw)
+        </p>
+        <div id="artworks" class="grid"></div>
+        <br>
+        <custom-menu selected="art">
+    </div>
+</body>
+
+<script>
+    let grid = document.getElementById("artworks");
+    for (let i = 0; i <= 26; i++) {
+        const img = document.createElement("img");
+        img.src = `my_art/Untitled_Artwork ${i}.png`;
+        img.classList.add("grid_item");
+        grid.appendChild(img);
+    }
+</script>
+
+</html>

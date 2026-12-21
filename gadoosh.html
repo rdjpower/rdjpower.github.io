@@ -1,0 +1,58 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>rdjpower's websitorium</title>
+    <link rel="stylesheet" href="default.css">
+    <link rel="icon" type="image/png" href="favicon.ico">
+    <script src="menu.js" defer></script>
+</head>
+
+<body>
+    <div class="mid">        
+        <p id="lol" style="font-size: 3vmin;" class="text">
+            GO TO WHERE I ASKED YOU TO GO!
+        </p>
+        <custom-menu selected="gadoosh">
+    </div>
+</body>
+
+<script>
+    const links = [
+        "https://www.youtube.com/watch?v=WmHckc6y2vA",
+        "https://www.youtube.com/watch?v=FnbRek-NuT4",
+        "https://www.youtube.com/watch?v=h76x4YC6PNw",
+        "https://www.youtube.com/watch?v=DFibh-i6OA8",
+        "https://www.youtube.com/watch?v=Pw9QnrLmcVg",
+        "https://www.youtube.com/watch?v=p3Gwi3uQAfM",
+        "https://www.youtube.com/watch?v=kF03N-n0JoA",
+        "https://www.youtube.com/watch?v=jRQhi2FJ9sI",
+        "https://www.youtube.com/watch?v=RGedgkRnGAc",
+        "https://www.youtube.com/watch?v=UWM5WuMDaiI",
+        "https://www.youtube.com/watch?v=u1hp0vy6DDY",
+        "https://www.youtube.com/watch?v=3Kg0Yw9VYVU",
+        "https://www.youtube.com/watch?v=aXbFXZTvXJw",
+        "https://www.youtube.com/watch?v=Fv0XysAlLL4",
+        "https://www.youtube.com/watch?v=-ODFVbWTlCI",
+        "https://www.youtube.com/watch?v=7XFACW0nMUM",
+        "https://www.youtube.com/watch?v=kGi0R4gpYB8",
+        "https://www.youtube.com/watch?v=hdatjEQ6fV0",
+        "https://www.youtube.com/watch?v=4k3B7Gg6q3w",
+        "https://www.youtube.com/watch?v=MkbxyZ3AUVQ",
+        "https://www.youtube.com/watch?v=HQnJ1mOgw9E",
+        "https://www.youtube.com/watch?v=wa2Y6NnOMKg",
+        "https://www.youtube.com/watch?v=-IU0EvHWGB4",
+        "https://www.youtube.com/watch?v=MnpgsP46tGk"
+    ]
+
+    setInterval(() => {
+        document.getElementById("lol").innerHTML += "<br>GO";
+    }, 100);
+
+    setTimeout(() => {
+        window.location.href = links[Math.floor(Math.random() * links.length)]
+    }, 3000);
+</script>
+
+</html>
